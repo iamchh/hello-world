@@ -2,6 +2,10 @@
 
 A responsive, browser-based chatbot demo with suggested prompts and a local rule-based response system.
 
+## Preview
+
+![Hello Bot chatbot interface](https://github.com/user-attachments/assets/1)
+
 ## Features
 
 - Responsive chat interface for desktop and mobile devices
