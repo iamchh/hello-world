@@ -4,7 +4,7 @@ A responsive, browser-based chatbot demo with suggested prompts and a local rule
 
 ## Preview
 
-![Hello Bot chatbot interface](https://github.com/user-attachments/assets/1)
+![Hello Bot chatbot interface](https://github.com/iamchh/hello-world/blob/main/Screenshot%202026-11-26%20145052.png)
 
 ## Features
 
